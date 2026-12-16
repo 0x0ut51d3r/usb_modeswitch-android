@@ -1,0 +1,9 @@
+android-ndk-r30/
+android-ndk-r30-linux.zip
+libusb-1.0.30/
+libusb-1.0.30.tar.bz2
+usb-modeswitch-2.6.3/
+usb-modeswitch-2.6.3.tar.bz2
+out/
+usb_modeswitch
+*.zip
