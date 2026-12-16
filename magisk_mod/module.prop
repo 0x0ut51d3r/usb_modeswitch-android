@@ -1,0 +1,6 @@
+id=usb_modeswitch
+name=USB ModeSwitch (ARM64)
+version=2.6.3
+versionCode=263
+author=local
+description=Binario usb_modeswitch 2.6.3 com libusb 1.0.30 estatica em /system/bin.
